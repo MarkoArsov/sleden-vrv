@@ -182,14 +182,25 @@ class IOTests(unittest.TestCase):
         sync.apply(self.output, self.previous)
         self.assertEqual(json.loads(self.previous.read_text()), data)
 
-    def test_publication_mismatch_is_not_retried(self):
+    def test_publication_mismatch_is_retried_until_site_matches(self):
         old = payload()
         old['hikes'][0]['destination'] = 'Stale content'
-        with patch.object(sync, 'fetch_json', return_value=old) as fetch:
-            with self.assertRaisesRegex(sync.SyncError, 'does not yet match'):
-                sync.verify('https://example.test', self.previous, attempts=2)
-        self.assertEqual(fetch.call_count, 1)
-        self.sleep.assert_not_called()
+        with patch.object(sync, 'fetch_json', side_effect=[old, payload()]) as fetch:
+            sync.verify('https://example.test', self.previous, attempts=3)
+        self.assertEqual(fetch.call_count, 2)
+        self.sleep.assert_called_once()
+
+    def test_publication_ignores_staleness_of_previously_published_file(self):
+        # Before Pages redeploys, the public file is yesterday's snapshot.
+        yesterday = {**payload(), 'generatedAt': '2026-09-23T07:00:00Z', 'today': '2026-09-23'}
+        with patch.object(sync, 'fetch_json', side_effect=[yesterday, payload()]) as fetch:
+            sync.verify('https://example.test', self.previous, attempts=3)
+        self.assertEqual(fetch.call_count, 2)
+
+    def test_publication_retries_malformed_public_file(self):
+        with patch.object(sync, 'fetch_json', side_effect=[{'error': 'x'}, payload()]) as fetch:
+            sync.verify('https://example.test', self.previous, attempts=2)
+        self.assertEqual(fetch.call_count, 2)
 
     def test_publication_retries_transport_failure(self):
         with patch.object(sync, 'fetch_json', side_effect=[sync.TransportError('HTTP failed'), payload()]) as fetch:
@@ -201,7 +212,7 @@ class IOTests(unittest.TestCase):
         with patch.object(sync, 'fetch_json', return_value={**payload(), 'generatedAt': '2026-09-26T06:00:00Z'}) as fetch:
             with self.assertRaisesRegex(sync.SyncError, 'does not yet match'):
                 sync.verify('https://example.test', self.previous, attempts=2)
-        self.assertEqual(fetch.call_count, 1)
+        self.assertEqual(fetch.call_count, 2)
 
 
 class TransportTests(unittest.TestCase):
@@ -216,6 +227,23 @@ class TransportTests(unittest.TestCase):
             with self.assertRaises(sync.TransportError) as error:
                 sync.fetch_json(secret)
         self.assertNotIn(secret, str(error.exception))
+
+    def test_fetch_allows_slow_endpoint(self):
+        ok = subprocess.CompletedProcess([], 0, b'{}', b'')
+        with patch.object(sync.subprocess, 'run', return_value=ok) as run:
+            sync.fetch_json('https://example.test', max_time=300)
+        args, kwargs = run.call_args
+        self.assertEqual(args[0][args[0].index('--max-time') + 1], '300')
+        self.assertGreater(kwargs['timeout'], 300)
+
+    def test_download_uses_slow_endpoint_timeout(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / 'candidate.json'
+            with patch.object(sync, 'validate'), \
+                    patch.object(sync, 'fetch_json', return_value=payload()) as fetch:
+                sync.download('https://example.test', Path(directory) / 'missing.json', output)
+        self.assertEqual(fetch.call_args.kwargs['max_time'], sync.FETCH_MAX_TIME)
+        self.assertGreaterEqual(sync.FETCH_MAX_TIME, 300)
 
     def test_html_http_success_and_timeout(self):
         with patch.object(sync.subprocess, 'run', return_value=subprocess.CompletedProcess([], 0, b'<html>error</html>', b'')):

@@ -24,10 +24,11 @@ Expected response shape:
 `today` is the server date in Europe/Skopje and is used to distinguish past
 from upcoming hikes. Each hike includes a `past` boolean.
 
-The action runs at 06:23, 09:23, 12:23 and 15:23 UTC (GitHub can delay scheduled
-runs), or manually from `main`. `HIKES_EXEC_URL` remains the only endpoint secret.
-It makes up to six requests, 30 seconds apart after failures, with a 60-second
-request timeout. HTTP failures, malformed JSON and stale successful responses
+The action is scheduled hourly at :45 from 03:45 to 21:45 UTC (GitHub delays
+and drops scheduled runs, so expect fewer), or manually from `main`.
+`HIKES_EXEC_URL` remains the only endpoint secret. The Apps Script endpoint often
+needs more than a minute when cold, so the action makes up to three requests,
+30 seconds apart after failures, with a 300-second request timeout. HTTP failures, malformed JSON and stale successful responses
 all retry. Each attempt uses a new cache-busting URL and preserves existing
 endpoint query parameters.
 
@@ -44,8 +45,8 @@ Changes only to `servedAt` or array order do not create commits. Exhausted retri
 leave the committed snapshot intact and fail the run with a reason.
 
 The action explicitly requests a Pages build using `pages: write`, even for an
-unchanged snapshot, then polls the public `hikes.json` until it matches the
-committed content. This also recovers a previous failed publication. A green run
+unchanged snapshot, then polls the public `hikes.json` (up to 20 times, 15
+seconds apart) until it matches the committed content. This also recovers a previous failed publication. A green run
 means the public JSON matched; browser offline caches may still show their last
 saved snapshot until connectivity returns. The app refreshes when brought back
 to the foreground or reconnected.

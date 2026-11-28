@@ -14,6 +14,8 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
 
 SKOPJE = ZoneInfo('Europe/Skopje')
+# The Apps Script endpoint often needs over a minute when cold; it may run up to 6 minutes.
+FETCH_MAX_TIME = 300
 
 
 class SyncError(Exception):
@@ -105,14 +107,14 @@ def request_url(url, refresh=False):
     return urlunsplit(parts._replace(query=urlencode(params), fragment=''))
 
 
-def fetch_json(url, refresh=False):
+def fetch_json(url, refresh=False, max_time=60):
     # Never print curl stderr: redirects or errors may expose the secret endpoint.
     try:
         result = subprocess.run([
             'curl', '--silent', '--show-error', '--location', '--fail',
             '--proto', '=http,https', '--proto-redir', '=http,https',
-            '--connect-timeout', '15', '--max-time', '60', request_url(url, refresh),
-        ], capture_output=True, timeout=65)
+            '--connect-timeout', '15', '--max-time', str(max_time), request_url(url, refresh),
+        ], capture_output=True, timeout=max_time + 10)
     except subprocess.TimeoutExpired:
         raise TransportError('request timed out') from None
     if result.returncode:
@@ -147,11 +149,11 @@ def write_json(path, payload):
     temporary.replace(path)
 
 
-def download(url, previous_path, output_path, attempts=6, delay=30):
+def download(url, previous_path, output_path, attempts=3, delay=30):
     previous = read_json(previous_path) if previous_path.exists() else None
 
     def attempt():
-        candidate = fetch_json(url, refresh=True)
+        candidate = fetch_json(url, refresh=True, max_time=FETCH_MAX_TIME)
         changed(candidate, previous)
         return candidate
 
@@ -176,9 +178,11 @@ def verify(url, expected_path, attempts=20, delay=15):
 
     def attempt():
         published = fetch_json(url)
-        validate(published)
+        if not isinstance(published, dict) or not isinstance(published.get('hikes'), list):
+            raise TransportError('public hikes.json is not a valid snapshot')
+        # Until Pages redeploys, the public file is the previous snapshot: keep polling.
         if fingerprint(published) != expected_digest:
-            raise SyncError('public site does not yet match the committed snapshot')
+            raise TransportError('public site does not yet match the committed snapshot')
 
     retry(attempt, attempts, delay)
     print('Verified public hikes.json: ' + expected_digest)
