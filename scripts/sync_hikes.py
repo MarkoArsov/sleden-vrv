@@ -172,7 +172,7 @@ def apply(candidate_path, destination):
         print('Snapshot unchanged (ignoring servedAt and hike order).')
 
 
-def verify(url, expected_path, attempts=20, delay=15):
+def verify(url, expected_path, attempts=40, delay=15):
     expected = read_json(expected_path)
     expected_digest = fingerprint(expected)
 

@@ -44,9 +44,12 @@ Changes to hike content are accepted even if the exporter reuses `generatedAt`.
 Changes only to `servedAt` or array order do not create commits. Exhausted retries
 leave the committed snapshot intact and fail the run with a reason.
 
-The action explicitly requests a Pages build using `pages: write`, even for an
-unchanged snapshot, then polls the public `hikes.json` (up to 20 times, 15
-seconds apart) until it matches the committed content. This also recovers a previous failed publication. A green run
+A data push starts a Pages deployment on its own. When nothing was pushed, the
+action explicitly requests a Pages build using `pages: write`, which recovers a
+previous failed publication. It does not request one after a push, because two
+overlapping deployments make Pages cancel one and delay publication. It then
+polls the public `hikes.json` (up to 40 times, 15 seconds apart, about 10
+minutes) until it matches the committed content. This also recovers a previous failed publication. A green run
 means the public JSON matched; browser offline caches may still show their last
 saved snapshot until connectivity returns. The app refreshes when brought back
 to the foreground or reconnected.

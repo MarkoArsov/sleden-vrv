@@ -31,6 +31,7 @@ jobs:
           EXEC_URL: ${{ secrets.HIKES_EXEC_URL }}
         run: python3 scripts/sync_hikes.py fetch --output "$RUNNER_TEMP/hikes.candidate.json"
       - name: Commit validated data
+        id: commit
         run: |
           # Re-check against current main after the potentially slow fetch.
           git pull --ff-only origin main
@@ -42,6 +43,7 @@ jobs:
             git commit -m "sync hikes $(date -I)"
             for attempt in 1 2 3; do
               if git push origin HEAD:main; then
+                echo "pushed=true" >> "$GITHUB_OUTPUT"
                 break
               fi
               if [ "$attempt" -eq 3 ]; then
@@ -58,11 +60,13 @@ jobs:
             done
           fi
       - name: Request GitHub Pages publication
+        # A push already starts a Pages deployment; requesting another races it
+        # and the first one gets cancelled, delaying publication by minutes.
+        # Without a push, this recovers a prior publication failure.
+        if: steps.commit.outputs.pushed != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # A bot commit alone is not a reliable Pages deployment trigger.
-          # Also recover a prior publication failure when data is unchanged.
           gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
       - name: Verify published data
         timeout-minutes: 25
