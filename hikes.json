@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T08:16:57Z",
-  "servedAt": "2026-11-29T12:36:21.425Z",
+  "generatedAt": "2026-11-29T16:16:23Z",
+  "servedAt": "2026-11-29T20:55:04.679Z",
   "today": "2026-11-29",
-  "filesRead": 116,
+  "filesRead": 117,
   "filesSkipped": 0,
-  "count": 6,
-  "totalCount": 38,
+  "count": 7,
+  "totalCount": 39,
   "hikes": [
     {
       "id": "Dctkp-FIrn-",
@@ -902,6 +902,28 @@
         "https://lh3.googleusercontent.com/d/1nQCQr3bJXVeBdfxiga3hu82tDTSOn3Zr"
       ],
       "image": "https://lh3.googleusercontent.com/d/1nQCQr3bJXVeBdfxiga3hu82tDTSOn3Zr",
+      "past": false
+    },
+    {
+      "id": "DgU4GTRtSgt",
+      "club": "pskh2o",
+      "date": "2026-12-06",
+      "time": "06:30",
+      "destination": "Кожув (Мушов Гроб – Смрдла – Михајлово)",
+      "destinationEn": "Kozhuf (Mushov Grob – Smrdla – Mihajlovo)",
+      "meetingPoint": "Пошта 2",
+      "price": null,
+      "difficulty": "Лесна акција",
+      "difficultyEn": "Easy hike",
+      "caption": "СВЕТСКИ ДЕН НА ПЛАНИНАТА ⛰️\n\nСветскиот ден на планината оваа година ќе го прославиме на 06.12.2026 на Кожув со домаќините од ПСК Орле од Кавадарци.\n\n📍 Старт: Мушов Гроб\n📏 8 км\n⬆️ 400 м D+\n⏱️ 4-6 часа\n⚡ Лесна акција\n\n🥾Опрема и облека (задолжителна):\n• Ранец 30-40 литра\n• Високи планинарски чевли со цврст ѓон\n• Облека соодветна на времето ( слоевита )\n• Капа и ракавици\n• Планинарски стапчиња\n\n*Понесете чинија и лажица ( ќе има гравче од организаторот )\n \n🚌 Поаѓање: 06:30 | Пошта 2\n📅 Пријавување до: 02.12.2026\n\n📞 Контакт: Јоцо 070/864-555 и Зуп 070/245-535 \n\n🕒 ПРОГРАМА НА НАСТАНОТ:\n• 09:00 часот – Старт на планинарењето од Мушов гроб.\n• 13:00 часот – Пристигнување на планинарите во Михајлово.\n• 14:00 часот – Свечено доделување на наградите од страна на Федерацијата на планинарски спортови на Македонија (ФПСМ).\n\n⚠️ ВАЖНИ НАПОМЕНИ:\n• Организираниот превоз ги остава учесниците на Мушов гроб, а ги зема од Михајлово.\n• Планинарската патека е во еден правец (Мушов гроб – Смрдла – Михајлово), не е кружна.",
+      "captionEn": "WORLD MOUNTAIN DAY ON THE MOUNTAIN ⛰️\n\nThis year we will celebrate World Mountain Day on 06.12.2026 on Kozhuf, with our hosts from PSK Orle from Kavadarci.\n\n📍 Start: Mushov Grob\n📏 8 km\n⬆️ 400 m D+\n⏱️ 4-6 hours\n⚡ Easy hike\n\n🥾Equipment and clothing (mandatory):\n• Backpack 30-40 liters\n• High hiking boots with a firm sole\n• Clothing suitable for the weather (layered)\n• Hat and gloves\n• Hiking poles\n\n*Bring a plate and a spoon (the organizer will provide beans)\n\n🚌 Departure: 06:30 | Pošta 2\n📅 Registration until: 02.12.2026\n\n📞 Contact: Jocо 070/864-555 and Zup 070/245-535\n\n🕒 EVENT PROGRAM:\n• 09:00 – Start of the hike from Mushov Grob.\n• 13:00 – Hikers arrive in Mihajlovo.\n• 14:00 – Award ceremony by the Federation of Mountaineering Sports of Macedonia (FPSM).\n\n⚠️ IMPORTANT NOTES:\n• The organized transport drops participants off at Mushov Grob and picks them up from Mihajlovo.\n• The hiking trail is one-way (Mushov Grob – Smrdla – Mihajlovo), not circular.",
+      "detailsFrom": "caption",
+      "sourceUrl": "https://www.instagram.com/p/DgU4GTRtSgt/",
+      "postedAt": "2026-11-29T12:54:21.000Z",
+      "images": [
+        "https://lh3.googleusercontent.com/d/1hizVKUeRYYLaJsS6BDx8P2nS2uBTopog"
+      ],
+      "image": "https://lh3.googleusercontent.com/d/1hizVKUeRYYLaJsS6BDx8P2nS2uBTopog",
       "past": false
     },
     {
