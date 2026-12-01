@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T08:17:20Z",
-  "servedAt": "2026-11-30T14:28:21.803Z",
-  "today": "2026-11-30",
-  "filesRead": 118,
+  "generatedAt": "2026-11-30T16:16:27Z",
+  "servedAt": "2026-12-01T05:06:07.081Z",
+  "today": "2026-12-01",
+  "filesRead": 119,
   "filesSkipped": 0,
-  "count": 7,
-  "totalCount": 39,
+  "count": 8,
+  "totalCount": 40,
   "hikes": [
     {
       "id": "Dctkp-FIrn-",
@@ -924,6 +924,28 @@
         "https://lh3.googleusercontent.com/d/1hizVKUeRYYLaJsS6BDx8P2nS2uBTopog"
       ],
       "image": "https://lh3.googleusercontent.com/d/1hizVKUeRYYLaJsS6BDx8P2nS2uBTopog",
+      "past": false
+    },
+    {
+      "id": "DgWvCrCs_oT",
+      "club": "psk_stratus",
+      "date": "2026-12-06",
+      "time": "06:30",
+      "destination": "Кожув (Мушов Гроб – Смрдла – Михајлово)",
+      "destinationEn": "Kozhuv (Mushov Grob – Smrdla – Mihajlovo)",
+      "meetingPoint": "Пошта 2, Железничка станица",
+      "price": "850 денари",
+      "difficulty": "Лесна акција",
+      "difficultyEn": "Easy hike",
+      "caption": "СВЕТСКИ ДЕН НА ПЛАНИНАТА ⛰️\n\nСветскиот ден на планината оваа година ќе го прославиме на 06.12.2026 на Кожув со домаќините од ПСК Орле од Кавадарци.\n\n📍 Старт: Мушов Гроб\n📏 8 км\n⬆️ 400 м D+\n⏱️ 4-6 часа\n⚡ Лесна акција\n\n🥾Опрема и облека (задолжителна)\n• Високи планинарски чевли со цврст ѓон\n• Облека соодветна на времето ( слоевита )\n• Капа и ракавици\n• Планинарски стапчиња\n\n*Понесете чинија и лажица ( ќе има гравче од организаторот )\n \n🚌 Поаѓање: 06:30 | Пошта 2\n📅 Пријавување до: 02.12.2026\n\n🚐 ПРЕВОЗ И ЦЕНА\n\n• Превоз: комбе\n• Цена: 850 денари.\n• Бројот на учесници е ограничен на 36 лица.\n\n⸻\n\n💳 ПРИЈАВУВАЊЕ И УПЛАТА\n\nУплатата се врши со претходна консултација со водичот Дејан Тодевски 📞 078401702\n\n🏦 УПЛАТА НА ЖИРО-СМЕТКА\n\nПримач: ПСК Стратус\nБанка: НЛБ\nЖиро-сметка: 210-076704430114\nНазнака: Кожув – Име и презиме\n\n⸻\n\n⏰ ТЕРМИНИ И МЕСТА НА ПОАЃАЊЕ\n\n• Пошта 2, Железничка станица 6 : 30ч\n⸻\n\n👤 ВОДИЧ\n\nДејан Тодевски\n📞 078 401 702\nИван Киселоски – Киц\nВладимир Павичевиќ\n\n🕒 ПРОГРАМА НА НАСТАНОТ:\n• 09:00 часот – Старт на планинарењето од Мушов гроб.\n• 13:00 часот – Пристигнување на планинарите во Михајлово.\n• 14:00 часот – Свечено доделување на наградите од страна на Федерацијата на планинарски спортови на Македонија (ФПСМ).\n\n⚠️ ВАЖНИ НАПОМЕНИ:\n• Организираниот превоз ги остава учесниците на Мушов гроб, а ги зема од Михајлово.\n• Планинарската патека е во еден правец (Мушов гроб – Смрдла – Михајлово), не е кружна.",
+      "captionEn": "WORLD MOUNTAIN DAY ⛰️\n\nThis year we will celebrate World Mountain Day on 06.12.2026 on Kozhuv with our hosts from PSK Orle from Kavadarci.\n\n📍 Start: Mushov Grob\n📏 8 km\n⬆️ 400 m D+\n⏱️ 4-6 hours\n⚡ Easy hike\n\n🥾Equipment and clothing (mandatory)\n• High hiking boots with a firm sole\n• Clothing suitable for the weather (layered)\n• Hat and gloves\n• Hiking poles\n\n*Bring a bowl and a spoon (the organizer will provide beans)\n\n🚌 Departure: 06:30 | Pošta 2\n📅 Registration until: 02.12.2026\n\n🚐 TRANSPORT AND PRICE\n\n• Transport: van\n• Price: 850 denars.\n• The number of participants is limited to 36 people.\n\n⸻\n\n💳 REGISTRATION AND PAYMENT\n\nPayment is made after prior consultation with the guide Dejan Todevski 📞 078401702\n\n🏦 PAYMENT TO CURRENT ACCOUNT\n\nRecipient: PSK Stratus\nBank: NLB\nAccount: 210-076704430114\nReference: Kozhuv – Name and surname\n\n⸻\n\n⏰ DEPARTURE TIMES AND PLACES\n\n• Pošta 2, Railway Station 6:30 a.m.\n⸻\n\n👤 GUIDES\n\nDejan Todevski\n📞 078 401 702\nIvan Kiseloski – Kic\nVladimir Pavičević\n\n🕒 EVENT PROGRAM:\n• 09:00 – Start of the hike from Mushov Grob.\n• 13:00 – Hikers arrive at Mihajlovo.\n• 14:00 – Award ceremony by the Mountaineering Sports Federation of Macedonia (FPSM).\n\n⚠️ IMPORTANT NOTES:\n• The organized transport drops participants off at Mushov Grob and picks them up from Mihajlovo.\n• The hiking trail is one-way (Mushov Grob – Smrdla – Mihajlovo), not circular.",
+      "detailsFrom": "caption",
+      "sourceUrl": "https://www.instagram.com/p/DgWvCrCs_oT/",
+      "postedAt": "2026-11-30T06:14:46.000Z",
+      "images": [
+        "https://lh3.googleusercontent.com/d/1-Gd1hVm016Jwd4PQg3ztrx-_Pvsaza34"
+      ],
+      "image": "https://lh3.googleusercontent.com/d/1-Gd1hVm016Jwd4PQg3ztrx-_Pvsaza34",
       "past": false
     },
     {
