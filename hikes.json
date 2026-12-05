@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T08:16:40Z",
-  "servedAt": "2026-12-05T12:38:11.558Z",
+  "generatedAt": "2026-12-05T16:16:08Z",
+  "servedAt": "2026-12-05T20:55:28.276Z",
   "today": "2026-12-05",
-  "filesRead": 125,
+  "filesRead": 126,
   "filesSkipped": 0,
-  "count": 7,
-  "totalCount": 41,
+  "count": 8,
+  "totalCount": 42,
   "hikes": [
     {
       "id": "Dctkp-FIrn-",
@@ -946,6 +946,28 @@
         "https://lh3.googleusercontent.com/d/1-Gd1hVm016Jwd4PQg3ztrx-_Pvsaza34"
       ],
       "image": "https://lh3.googleusercontent.com/d/1-Gd1hVm016Jwd4PQg3ztrx-_Pvsaza34",
+      "past": false
+    },
+    {
+      "id": "Dgjk7pAqXro",
+      "club": "psk_stratus",
+      "date": "2026-12-08",
+      "time": "06:00",
+      "destination": "Кожле – Карабуниште",
+      "destinationEn": "Kozhle – Karabunishte",
+      "meetingPoint": "Пошта 2 – Железничка станица",
+      "price": "500 денари",
+      "difficulty": "ЛЕСНА",
+      "difficultyEn": "Easy",
+      "caption": "🏞️ КОЖЛЕ – КАРАБУНИШТЕ\n\n📅 Вторник, 8 декември 2026 година\n\nКожле е село во Општина Петровец, познато по црквата „Вознесение Христово“ и гробот на македонскиот поет Гане Тодоровски. Карабуниште е мало планинско село во Општина Велес, сместено во подножјето на Голешница, на 500 м надморска височина.\n\n🥾 ОПИС НА ТУРАТА\n\nЛесна пешачка тура за љубителите на природата. Од Кожле се движиме низ живописен предел со поглед кон Таорската Клисура, до вливот на Пчиња во Вардар. Го преминуваме Вардар преку автентичен висечки мост, продолжуваме до манастирот „Св. Илија“, каде што има можност за одмор и дополнување вода. Последниот дел од патеката води низ прекрасна шума до селото Карабуниште.\n\n📊 КАРАКТЕРИСТИКИ НА ТУРАТА\n\n* Должина: 16 км\n* Висинска разлика: 600 м D+\n* Тежина: ЛЕСНА\n\n🥾 ОПРЕМА И ОБЛЕКА (ЗАДОЛЖИТЕЛНО)\n\n* Високи планинарски чевли со цврст ѓон\n* Слоевита облека, соодветна на временските услови\n* Капа и ракавици\n* Планинарски стапчиња\n\n🚌 ПОАЃАЊЕ\n\n06:00 ч. | Пошта 2 – Железничка станица\n\n🚐 ПРЕВОЗ И ЦЕНА\n\n* Превоз: комбе\n* Цена: 500 денари\n* Ограничен број: 36 учесници\n\n💳 ПРИЈАВУВАЊЕ И УПЛАТА\n\nУплата со претходна консултација со водичот Дејан Тодевски.\n\n🏦 УПЛАТА НА ЖИРО-СМЕТКА\n\n* Примач: ПСК Стратус\n* Банка: НЛБ\n* Жиро-сметка: 210-076704430114\n* Назнака: Кожле – Име и презиме\n\n👤 ВОДИЧИ\n\n* Дејан Тодевски – 078 401 702\n* Иван Киселоски – Киц\n* Владимир Павичевиќ",
+      "captionEn": "🏞️ KOZHLE – KARABUNISHTE\n\n📅 Tuesday, 8 December 2026\n\nKozhle is a village in the Petrovec Municipality, known for the church \"Ascension of Christ\" and the grave of the Macedonian poet Gane Todorovski. Karabunishte is a small mountain village in the Veles Municipality, located at the foot of Goleshnica, at an altitude of 500 m.\n\n🥾 TOUR DESCRIPTION\n\nAn easy hike for nature lovers. From Kozhle we move through a picturesque landscape with a view of the Taor Gorge, to the confluence of the Pcinja and the Vardar. We cross the Vardar over an authentic suspension bridge, continue to the monastery \"St. Elijah\", where there is an opportunity to rest and refill water. The last part of the trail leads through beautiful forest to the village of Karabunishte.\n\n📊 TOUR CHARACTERISTICS\n\n* Length: 16 km\n* Elevation gain: 600 m D+\n* Difficulty: EASY\n\n🥾 EQUIPMENT AND CLOTHING (MANDATORY)\n\n* High hiking boots with a firm sole\n* Layered clothing suitable for the weather conditions\n* Hat and gloves\n* Hiking poles\n\n🚌 DEPARTURE\n\n06:00 | Post Office 2 – Railway Station\n\n🚐 TRANSPORT AND PRICE\n\n* Transport: minivan\n* Price: 500 denars\n* Limited number: 36 participants\n\n💳 REGISTRATION AND PAYMENT\n\nPayment after prior consultation with the guide Dejan Todevski.\n\n🏦 BANK ACCOUNT PAYMENT\n\n* Recipient: PSK Stratus\n* Bank: NLB\n* Account: 210-076704430114\n* Reference: Kozhle – First and last name\n\n👤 GUIDES\n\n* Dejan Todevski – 078 401 702\n* Ivan Kiseloski – Kic\n* Vladimir Pavichevikj",
+      "detailsFrom": "caption",
+      "sourceUrl": "https://www.instagram.com/p/Dgjk7pAqXro/",
+      "postedAt": "2026-12-05T05:55:46.000Z",
+      "images": [
+        "https://lh3.googleusercontent.com/d/1c_7EMjtsvLON-VMIJn-e0zLppL37KMMP"
+      ],
+      "image": "https://lh3.googleusercontent.com/d/1c_7EMjtsvLON-VMIJn-e0zLppL37KMMP",
       "past": false
     },
     {
