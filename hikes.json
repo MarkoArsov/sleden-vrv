@@ -1,10 +1,10 @@
 {
   "generatedAt": "2026-12-06T08:17:03Z",
-  "servedAt": "2026-12-06T12:38:46.167Z",
-  "today": "2026-12-06",
+  "servedAt": "2026-12-07T02:54:40.632Z",
+  "today": "2026-12-07",
   "filesRead": 127,
   "filesSkipped": 0,
-  "count": 8,
+  "count": 6,
   "totalCount": 42,
   "hikes": [
     {
@@ -924,7 +924,7 @@
         "https://lh3.googleusercontent.com/d/1hizVKUeRYYLaJsS6BDx8P2nS2uBTopog"
       ],
       "image": "https://lh3.googleusercontent.com/d/1hizVKUeRYYLaJsS6BDx8P2nS2uBTopog",
-      "past": false
+      "past": true
     },
     {
       "id": "DgWvCrCs_oT",
@@ -946,7 +946,7 @@
         "https://lh3.googleusercontent.com/d/1-Gd1hVm016Jwd4PQg3ztrx-_Pvsaza34"
       ],
       "image": "https://lh3.googleusercontent.com/d/1-Gd1hVm016Jwd4PQg3ztrx-_Pvsaza34",
-      "past": false
+      "past": true
     },
     {
       "id": "Dgjk7pAqXro",
