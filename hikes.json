@@ -1,10 +1,10 @@
 {
   "generatedAt": "2026-12-12T08:16:26Z",
-  "servedAt": "2026-12-12T10:45:51.039Z",
-  "today": "2026-12-12",
+  "servedAt": "2026-12-13T02:23:31.462Z",
+  "today": "2026-12-13",
   "filesRead": 134,
   "filesSkipped": 0,
-  "count": 6,
+  "count": 5,
   "totalCount": 43,
   "hikes": [
     {
@@ -990,7 +990,7 @@
         "https://lh3.googleusercontent.com/d/1b12tWSJVN9j7IukhzdM13JgFoniCCX0o"
       ],
       "image": "https://lh3.googleusercontent.com/d/1b12tWSJVN9j7IukhzdM13JgFoniCCX0o",
-      "past": false
+      "past": true
     },
     {
       "id": "DghytMhCK-C",
