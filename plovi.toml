@@ -1,0 +1,45 @@
+# Reviewed plovi policy. Uncomment values to override project defaults.
+
+[limits]
+# running_tasks = 2
+# waiting_for_review = 3
+# attempts_per_stage = 2
+# max_changed_files = 40
+# max_changed_lines = 1500
+# ceiling_factor = 4
+# size_exempt = ["**/package-lock.json", "**/*.lock"]
+
+[paths]
+# protected = [".github/workflows/**", "**/migrations/**"]
+
+[execution]
+# unattended_permission_mode = "profile"
+# tracking_mode = "auto"
+# require_plan_approval = true
+# runtime_pin = false
+
+[autonomy]
+# level = "assisted"
+
+[grants]
+
+[corrections]
+# same_session_rounds = 2
+# challenges = 3
+
+[budgets]
+# task_minutes = 120
+# task_attempts = 10
+# task_cost_usd = 0
+
+[isolation]
+# mode = "none"
+# runtime = "auto"
+# image = ""
+# network = "on"
+# mount_harness_config = []
+# api_key_env = []
+# checkout = "task-worktree"
+
+[issues]
+# prefix = ""
